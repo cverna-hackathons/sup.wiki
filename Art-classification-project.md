@@ -5,3 +5,6 @@ Fine art:
 * Drawing – charcoal, chalk, crayon, pastel, pencil, or pen and ink
 * Painting – oils, watercolor, gouache, acrylics, ink and wash, tempera, or encaustic paints
 * Printmaking – woodcuts, stencils, engraving, etching and lithography, or screen-printing, foil imaging, or giclee prints
+
+Dataset:
+https://github.com/cs-chan/ArtGAN/tree/master/WikiArt%20Dataset
