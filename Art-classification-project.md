@@ -8,3 +8,5 @@ Fine art:
 
 Dataset:
 https://github.com/cs-chan/ArtGAN/tree/master/WikiArt%20Dataset
+
+Check out the meta data and training data in repo: [https://github.com/cs-chan/ArtGAN](https://github.com/cs-chan/ArtGAN)
